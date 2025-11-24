@@ -56,10 +56,10 @@ const distributions = [
     {
         name: "Pop!_OS",
         description: "An Ubuntu-based Linux distribution made by System76. Features GNOME desktop with customizations, Nvidia graphics support, and focus on productivity.",
-        isoLink: "https://pop.system76.com/",
+        isoLink: "https://system76.com/pop/download/",
         wikiLink: "https://support.system76.com/",
-        pros: ["Great Nvidia support", "Auto-tiling window manager", "Clean GNOME experience", "Good for developers"],
-        cons: ["Ubuntu-based limitations", "System76 hardware focus", "Limited to GNOME"],
+        pros: ["Great Nvidia support", "Auto-tiling window manager", "New desktop environment cosmic, (granted, its in beta but its good)", "Good for developers"],
+        cons: ["Ubuntu-based limitations", "System76 hardware focus", "Cosmic"],
         icon: "https://i0.wp.com/hackingthehike.com/wp-content/uploads/2022/07/Pop_OS-Logo-nobg.svg_.png?fit=2560,1771&ssl=1"
     },
     {
