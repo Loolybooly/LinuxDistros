@@ -93,6 +93,7 @@ const distributions = [
         name: "Omarchy",
         description: "An opinionated Linux distro by DHH and is Arch based",
         isoLink: "https://iso.omarchy.org/omarchy-3.2.0.iso",
+        wikiLink: "https://omarchy.org",
         pros: ["Preinstalled apps", "Arch based", "Weekly updates", "Hyprland"],
         cons: ["Preinstalled apps", "Arch based", "Weekly updates", "Hyprland"],
         icon: "https://github.com/basecamp/omarchy/blob/master/icon.png?raw=true"
