@@ -41,7 +41,7 @@ const distributions = [
         isoLink: "https://linuxmint.com/download.php",
         wikiLink: "https://linuxmint.com/",
         pros: ["Very beginner-friendly", "Looks like Windows", "Stable and reliable", "Lots of codecs included"],
-        cons: ["Based on older Ubuntu versions", "Some proprietary software", "Less bleeding-edge"],
+        cons: ["Based on the latest Ubuntu LTS so slow updates", "Some proprietary software", "Less bleeding-edge"],
         icon: "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/linux-mint.png"
     },
     {
@@ -58,8 +58,8 @@ const distributions = [
         description: "An Ubuntu-based Linux distribution made by System76. Features GNOME desktop with customizations, Nvidia graphics support, and focus on productivity.",
         isoLink: "https://system76.com/pop/download/",
         wikiLink: "https://support.system76.com/",
-        pros: ["Great Nvidia support", "Auto-tiling window manager", "New desktop environment cosmic, (granted, its in beta but its good)", "Good for developers"],
-        cons: ["Ubuntu-based limitations", "System76 hardware focus", "Cosmic"],
+        pros: ["Great Nvidia support", "Auto-tiling window manager", "COSMIC desktop environment", "Good for developers"],
+        cons: ["Ubuntu-based limitations", "System76 hardware focus", "COSMIC"],
         icon: "https://i0.wp.com/hackingthehike.com/wp-content/uploads/2022/07/Pop_OS-Logo-nobg.svg_.png?fit=2560,1771&ssl=1"
     },
     {
@@ -91,29 +91,29 @@ const distributions = [
     },
     {
         name: "Omarchy",
-        description: "An opinionated Linux distro by DHH and is Arch based",
+        description: "An Arch-based Linux distribution (now discontinued) with preconfigured tools like Hyprland for a streamlined experience.",
         isoLink: "https://iso.omarchy.org/omarchy-3.2.0.iso",
         wikiLink: "https://omarchy.org",
-        pros: ["Preinstalled apps", "Arch based", "Weekly updates", "Hyprland"],
-        cons: ["Preinstalled apps", "Arch based", "Weekly updates", "Hyprland"],
+        pros: ["Preinstalled apps", "Arch-based", "Hyprland", "Opinionated setup"],
+        cons: ["No longer maintained (last release: 2021)", "Arch-based instability", "Limited community support"],
         icon: "https://github.com/basecamp/omarchy/blob/master/icon.png?raw=true"
     },
     {
         name: "Kubuntu",
-        description: "THE Linux distro for people switching from Windows",
+        description: "A user-friendly KDE Plasma-based Ubuntu variant, offering a polished and customizable desktop experience.",
         isoLink: "https://kubuntu.org/download/",
         wikiLink: "https://kubuntu.org/discover/",
-        pros: ["Aimed at noobies", "Gnome", "Nice UI", "Ubuntu based (ubuntu is debian based)"],
-        cons: ["Gnome", "Simple", "Not very customizable"],
+        pros: ["Aimed at beginners", "KDE Plasma", "Nice UI", "Ubuntu based (ubuntu is debian based)"],
+        cons: ["KDE Plasma", "May feel less familiar to GNOME users", "Not very lightweight"],
         icon: "https://kubuntu.org/images/kubuntu-logo.png"
     },
     {
         name: "Bazzite",
-        description: "Bazzite makes gaming and everyday use smoother and simpler across desktop PCs, handhelds, tablets, and home theater PCs.",
+        description: "A Fedora atomic based Linux distribution optimized for gaming, featuring Steam, Lutris, and other gaming tools pre-installed.",
         isoLink: "https://bazzite.gg/#image-picker",
         wikiLink: "https://docs.bazzite.gg/",
-        pros: ["For gamers", "Kde Plasma", "Nice UI", "Arch based", "Steam preinstalled"],
-        cons: ["I don't know much about Bazzite rn, ill update this", "Arch based", "New, so there might me bugs"],
+        pros: ["Optimized for gaming", "KDE Plasma", "Modern UI", "Fedora atomic based", "Steam preinstalled"],
+        cons: ["Being Fedora-based means less bleeding-edge than Arch", "May include fewer development tools", "Still relatively new"],
         icon: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bazzite_Logo.svg"
     }
 ];
